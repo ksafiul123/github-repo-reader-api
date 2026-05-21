@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: github-repo-reader
+  datasource:
+    url: jdbc:postgresql://localhost:5432/github_reader_db
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  github:
+    owner: abusaeed2433
+    repo: JavaInREADME
+    branch: main
+    token: ${GITHUB_TOKEN:}
+  sync:
+    cron: "0 0 3 * * *"

@@ -1,0 +1,104 @@
+{
+  "info": {
+    "name": "Github Repo Reader API",
+    "_postman_id": "b6f3e8b2-7d5d-4d91-a111-9b9b7c1d111",
+    "description": "Postman collection for Github Repo Reader Assignment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Read Contributions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/read_contributions",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "read_contributions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read Indices",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/read_indices",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "read_indices"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read Blog",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/read_blog?topic_name=Java%20Basics&sub_topic_name=Variables",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "read_blog"
+          ],
+          "query": [
+            {
+              "key": "topic_name",
+              "value": "Java Basics"
+            },
+            {
+              "key": "sub_topic_name",
+              "value": "Variables"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Manual Sync (Optional)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/sync",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "sync"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
